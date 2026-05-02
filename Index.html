@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Chlen Downloader</title>
+</head>
+<body>
+    <h1>YouTube Video Downloader</h1>
+    <!-- Эта форма будет отправлять данные на наш сервер -->
+    <form action="/download" method="post">
+        <input type="text" name="url" placeholder="Вставьте ссылку на видео" required>
+        
+        <label for="quality">Выберите качество:</label>
+        <select name="quality" id="quality">
+            <option value="high">Высокое (1080p+)</option>
+            <option value="medium" selected>Среднее (720p)</option>
+            <option value="low">Маленькое (480p)</option>
+        </select>
+        
+        <button type="submit">Скачать</button>
+    </form>
+</body>
+</html>
